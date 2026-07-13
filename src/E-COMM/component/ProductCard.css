@@ -1,0 +1,171 @@
+.card{
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.image-container{
+    position:relative;
+}
+
+.image-container img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.wishlist-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:white;
+
+    cursor:pointer;
+
+    color:#9C5E38;
+    font-size:18px;
+}
+
+.prev-btn,
+.next-btn{
+
+    position:absolute;
+
+    top:50%;
+    transform:translateY(-50%);
+
+    width:40px;
+    height:40px;
+
+    border:none;
+    border-radius:50%;
+
+    background:rgba(80,50,30,.8);
+
+    color:white;
+
+    cursor:pointer;
+}
+
+.prev-btn{
+    left:15px;
+}
+
+.next-btn{
+    right:15px;
+}
+
+.dots{
+
+    position:absolute;
+
+    bottom:15px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    gap:6px;
+}
+
+.dots span{
+
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    opacity:.5;
+}
+
+.dots .active{
+    opacity:1;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h2{
+    color:#4B2E2A;
+    margin-bottom:8px;
+}
+
+.card-content p{
+   color:#5C3D2E;
+   font-size: 18px;
+}
+
+.price-rating{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:18px 0;
+}
+
+.star{
+    color:#C97A2B;
+    margin-right:5px;
+}
+
+.bag-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+     background-color:#5C3D2E;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.bag-btn:hover{
+
+    /* background:#5C4033; */
+    background-color:#D98CA3;;
+}
+
+.wishlist-btn svg{
+    transition:0.3s ease;
+}
+
+.heart-active{
+   color:#D98CA3;
+}
+
+.wishlist-btn:hover svg{
+    transform:scale(1.15);
+}
+
+

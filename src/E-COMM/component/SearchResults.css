@@ -1,0 +1,60 @@
+.search-results{
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 40%;
+
+    background: #4E3629;
+
+    border: 1px solid #6F4E37;
+    border-radius: 14px;
+
+    box-shadow:
+        0 12px 30px rgba(44,26,17,.45),
+        0 4px 12px rgba(44,26,17,.25);
+
+    z-index: 9999;
+
+    max-height: 350px;
+    overflow-y: auto;
+}
+.search-box{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-item{
+
+    display:flex;
+
+    gap:12px;
+
+    align-items:center;
+
+    padding:12px;
+
+    text-decoration:none;
+
+    color:#f8f3ef;
+
+}
+
+.search-item:hover{
+    color:#D98CA3 ;
+
+    background:#f8f3ef;
+
+}
+
+.search-item img{
+
+    width:55px;
+
+    height:55px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+}

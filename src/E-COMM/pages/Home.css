@@ -1,0 +1,82 @@
+.home{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#F5EBE0;
+
+    padding:60px;
+
+}
+
+.hero-card{
+
+    width:900px;
+
+    padding:90px 70px;
+
+    text-align:center;
+
+    background:#4E3629;
+
+    border-radius:28px;
+
+    border:1px solid rgba(250,246,240,.15);
+
+    box-shadow:
+        0 20px 45px rgba(44,26,17,.35);
+
+}
+
+.hero-subtitle{
+
+    color:#D98CA3;
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+    font-family:"Poppins",sans-serif;
+
+}
+
+.hero-title{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:82px;
+
+    font-style:italic;
+
+    color:#FAF6F0;
+
+    margin-bottom:20px;
+
+}
+
+.hero-tagline{
+
+    color:#F5EBE0;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:28px;
+
+    font-style:italic;
+
+    line-height:1.8;
+
+    max-width:700px;
+
+    margin:0 auto;
+
+}
