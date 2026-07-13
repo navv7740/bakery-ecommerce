@@ -74,14 +74,6 @@ Run the application
 npm start
 ```
 
-The application will be available at:
-
-```
-http://localhost:3000
-```
-
----
-
 ## 🌟 Highlights
 
 - Responsive UI
