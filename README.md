@@ -1,23 +1,23 @@
-# 🥐 Crumbs & Co. – Bakery E-Commerce Website
+#  Crumbs & Co. – Bakery E-Commerce Website
 
 A modern and responsive bakery e-commerce web application built with **React.js**, designed to provide a seamless online shopping experience. The project features product browsing, category-wise navigation, real-time search, wishlist management, and a dynamic shopping cart using the React Context API.
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🍰 Browse bakery products across multiple categories
-- 🔍 Real-time product search
-- ❤️ Wishlist sidebar powered by Context API
-- 🛒 Shopping cart with quantity management
-- 📄 Product details page
-- 📱 Responsive design for desktop and mobile devices
-- 🎨 Elegant bakery-inspired user interface
-- ⚡ Fast and interactive React application
+-  Browse bakery products across multiple categories
+-  Real-time product search
+-  Wishlist sidebar powered by Context API
+- Shopping cart with quantity management
+-  Product details page
+-  Responsive design for desktop and mobile devices
+-  Elegant bakery-inspired user interface
+-  Fast and interactive React application
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - React.js
 - JavaScript
@@ -48,7 +48,7 @@ src
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 Clone the repository
 
@@ -74,7 +74,7 @@ Run the application
 npm start
 ```
 
-## 🌟 Highlights
+##  Highlights
 
 - Responsive UI
 - Component-based architecture
@@ -86,7 +86,7 @@ npm start
 
 ---
 
-## 📌 Future Improvements
+##  Future Improvements
 
 - User Authentication
 - Payment Gateway Integration
@@ -97,7 +97,7 @@ npm start
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Navya**
 
